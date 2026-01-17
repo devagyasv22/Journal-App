@@ -1,0 +1,17 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI}
+      database: journaldb
+      auto-index-creation: true
+    redis:
+      url: ${REDIS_URL}
+
+server:
+  port: ${PORT:8080}
+  servlet:
+    context-path: /journal
+
+weather:
+  api:
+    key: ${WEATHER_API_KEY}
